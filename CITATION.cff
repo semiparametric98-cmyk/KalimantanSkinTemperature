@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Seven shades of heat: code and data for LCSS time series clustering and CatBoost forecasting of Earth skin temperature in Kalimantan"
+type: software
+license: MIT
+date-released: 2026-12-21
+authors:
+  - family-names: Dani
+    given-names: Andrea Tri Rian
+    orcid: "https://orcid.org/0000-0003-1949-3215"
+  - family-names: Jamaluddin
+    given-names: Ahmad Hakiim
+    orcid: "https://orcid.org/0000-0002-1715-6912"
+  - family-names: Anam
+    given-names: Syaiful
+    orcid: "https://orcid.org/0000-0002-6627-0084"
+  - family-names: Fauziyah
+    given-names: Meirinda
+    orcid: "https://orcid.org/0009-0003-0765-1965"
+  - family-names: Hamdani
+    given-names: Dadan
+    orcid: "https://orcid.org/0000-0002-5370-0559"
+  - family-names: Chamidah
+    given-names: Nur
+    orcid: "https://orcid.org/0000-0003-1592-4671"
+  - family-names: Aydin
+    given-names: Dursun
+    orcid: "https://orcid.org/0000-0001-8393-1270"
+  - family-names: Ratnasari
+    given-names: Vita
+    orcid: "https://orcid.org/0000-0002-7579-4752"
+  - family-names: Candra
+    given-names: Yossy
+    orcid: "https://orcid.org/0009-0006-5674-8802"
+  - family-names: Purwiyanto
+    given-names: Jonathan Graceson Chandra
+    orcid: "https://orcid.org/0009-0003-4817-0455"
+keywords:
+  - time series clustering
+  - longest common subsequence
+  - dynamic time warping
+  - CatBoost
+  - Earth skin temperature
+  - ENSO
+  - Kalimantan
+repository-code: "https://github.com/semiparametric98-cmyk/KalimantanSkinTemperature"
